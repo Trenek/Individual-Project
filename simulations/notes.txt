@@ -1,0 +1,3 @@
+machanie c_e z c_s ustalonym
+tamte wykresy, ale zamiast y dajemy x
+sprawdzić trajektorie

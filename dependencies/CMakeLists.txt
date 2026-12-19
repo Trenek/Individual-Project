@@ -1,5 +1,7 @@
 add_subdirectory(CAPD)
 
+find_program(GNUPLOT_EXECUTABLE gnuplot REQUIRED)
+
 set(INCLUDE_DIRECTORIES
 )
 

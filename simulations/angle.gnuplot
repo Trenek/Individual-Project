@@ -1,0 +1,16 @@
+set term qt 0 size 800,600
+set title 'Change In Angle'
+set xlabel 'rθ'
+set ylabel 'max Δθ'
+set pointsize 1.5
+set grid
+
+plot ARG1 with lines lc rgb '#000000'
+
+bind 'Close' 'exit'
+bind 'End' 'exit'
+
+while (1) {
+    pause 1
+    replot
+}

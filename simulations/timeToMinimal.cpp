@@ -34,13 +34,7 @@ float findFirst(capd::LDPoincareMap &map) {
 
 int main() {
     class gnuPlotManager manager{{
-        {
-            .name = "",
-            .file = "angle.dat",
-
-            .xName = "dθ",
-            .yName = "t",
-        },
+        "timeToMinimal.dat",
     }};
 
     constexpr uint32_t order = 20;
@@ -70,7 +64,6 @@ int main() {
 
     manager.print(0, "{} {}\n", dt, t);
     manager.fflush();
-    manager.initGNUPlot();
 
     while (dt <= 0.1) {
         dt += 0.001;

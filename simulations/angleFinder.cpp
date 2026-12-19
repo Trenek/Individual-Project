@@ -39,13 +39,7 @@ int main(int argc, char **argv) {
     long double dy0 = argc > 1 ? atof(argv[1]) : 2.0 * 360.0 / 4.0;
 
     class gnuPlotManager manager{{
-        {
-            .name = "Trajektoria",
-            .file = "foundTraj.dat",
-
-            .xName = "x",
-            .yName = "y",
-        },
+        "angleFinder.dat",
     }};
 
     constexpr uint32_t order = 20;
@@ -70,7 +64,6 @@ int main(int argc, char **argv) {
 
     manager.print(0, "{} {}\n", u[0] * cos(u[1]), u[0] * sin(u[1]));
     manager.fflush();
-    manager.initGNUPlot();
 
     while (t < 20) {
         u = solver(t, u);

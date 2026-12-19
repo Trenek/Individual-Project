@@ -5,12 +5,7 @@
 
 int main() {
     class gnuPlotManager manager{{
-        {
-            .name = "Trajektoria",
-            .file = "traj1.dat",
-            .xName = "r",
-            .yName = "dr",
-        },
+        "traj2d2.dat",
     }};
 
     struct InitData init = {
@@ -40,7 +35,6 @@ int main() {
 
     manager.print(0, "{} {}\n", u[R], u[DR]);
     manager.fflush();
-    manager.initGNUPlot();
 
     while (t < 20) {
         std::print("{} {}\n", u[R], u[DR]);

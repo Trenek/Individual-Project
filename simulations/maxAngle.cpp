@@ -34,13 +34,7 @@ float findFirst(capd::LDPoincareMap &map) {
 
 int main() {
     class gnuPlotManager manager{{
-        {
-            .name = "Change In Angle",
-            .file = "angle.dat",
-
-            .xName = "r0",
-            .yName = "max Δθ",
-        },
+        "maxAngle.dat",
     }};
 
     float cs = 1e-5;
@@ -66,7 +60,6 @@ int main() {
 
     manager.print(0, "{} {}\n", u[DT], getAngle(map, u));
     manager.fflush();
-    manager.initGNUPlot();
 
     while (u[DT] <= 0.1) {
         u[DT] += inc;
