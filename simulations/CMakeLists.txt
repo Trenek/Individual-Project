@@ -27,21 +27,21 @@ add_executable(Trajectory2D3
     "${CMAKE_CURRENT_SOURCE_DIR}/trajectory2d3.cpp"
 )
 target_link_libraries(Trajectory2D3 Common)
-setupGnuPlot(TrajectoryPlot2D3 "trajectory2d3.gnuplot" "traj2d3.dat")
+setupGnuPlot(Trajectory2D3Plot "trajectory2d3.gnuplot" "traj2d3.dat")
 
 project(Trajectory2D2 LANGUAGES CXX)
 add_executable(Trajectory2D2
     "${CMAKE_CURRENT_SOURCE_DIR}/trajectory2d2.cpp"
 )
 target_link_libraries(Trajectory2D2 Common)
-setupGnuPlot(TrajectoryPlot2D2 "trajectory2d2.gnuplot" "traj2d2.dat")
+setupGnuPlot(Trajectory2D2Plot "trajectory2d2.gnuplot" "traj2d2.dat")
 
 project(Trajectory3D LANGUAGES CXX)
 add_executable(Trajectory3D
     "${CMAKE_CURRENT_SOURCE_DIR}/trajectory3d.cpp"
 )
 target_link_libraries(Trajectory3D Common)
-setupGnuPlot(TrajectoryPlot3D "trajectory3d.gnuplot" "traj3d.dat")
+setupGnuPlot(Trajectory3DPlot "trajectory3d.gnuplot" "traj3d.dat")
 
 project(MaxAngle LANGUAGES CXX)
 add_executable(MaxAngle
